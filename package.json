@@ -31,7 +31,7 @@
     "eslint": "^9.0.0 || ^10.0.0"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.0.3",
     "@types/aria-query": "^5.0.4",
     "@types/node": "^26.6.5",
